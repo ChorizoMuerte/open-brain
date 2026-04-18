@@ -1,0 +1,15 @@
+# Obsidian workspace files
+.obsidian/workspace*.json
+.obsidian/workspace/
+.obsidian/plugins/
+
+# Claude Code processed logs
+.claude/youtube_processed.json
+.claude/logs/
+
+# Personal config
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
