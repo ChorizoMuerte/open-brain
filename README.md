@@ -25,7 +25,7 @@ vault/
 1. Copy the `templates/` folder into `2. Settings/Templates/` in your vault
 2. Install [Obsidian Templater plugin](https://github.com/SilentVoid13/Templater)
 3. Point Templater at your Templates folder
-4. Enable the `Minimal` CSS snippet from `.obsidian/snippets/` (optional — hides YAML properties on notes)
+4. Enable the `yt-note` CSS snippet from `.obsidian/snippets/` in Obsidian (`Settings → Appearance → CSS Snippets`) — hides YAML properties on YouTube notes and adds the `[!reaction]` callout style
 
 That's it. Use the templates when you create new notes.
 

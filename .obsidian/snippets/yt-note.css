@@ -1,0 +1,21 @@
+/* ============================================
+   Open Brain — YouTube Notes (cssclasses: yt-note)
+   Requires: Minimal theme
+   ============================================ */
+
+/* Hide the properties panel on yt-note notes */
+.yt-note .metadata-container {
+  display: none !important;
+}
+
+/* Custom callout: [!reaction] — accent color, zap icon */
+.callout[data-callout="reaction"] {
+  --callout-color: 255, 26, 255;
+  --callout-icon: lucide-zap;
+}
+
+/* Slightly de-emphasize the collapsed source callout title */
+.yt-note .callout[data-callout="info"] .callout-title {
+  opacity: 0.6;
+  font-size: 0.85em;
+}

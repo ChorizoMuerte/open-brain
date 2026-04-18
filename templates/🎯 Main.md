@@ -1,7 +1,7 @@
 # {{title}}
 
 #hub
-Hub: [[🎯 Hub]]
+Hub: [[Home]]
 Related:
 
 ---
