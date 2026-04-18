@@ -31,9 +31,9 @@ That's it. Use the templates when you create new notes.
 
 ---
 
-## Level 2 — Second Brain + offline AI with Openbrain
+## Level 2 — Second Brain + offline AI with Open Brain
 
-Adds local AI processing via Ollama and Claude Code hooks.
+Adds offline AI processing via Ollama and Claude Code — nothing leaves your machine.
 
 **Additional requirements:**
 - [Claude Code](https://claude.ai/code)
