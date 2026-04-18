@@ -1,4 +1,4 @@
-# /launch — Rob's Daily Startup
+# /launch — Daily Startup
 
 Run this at the start of any session. Does the following in order:
 
@@ -10,7 +10,7 @@ Report back:
 - Any `#health` tagged entries that haven't been logged yet
 
 ## Step 2 — Ask about Ollama processing
-After reporting the daily context, ask Rob exactly this question:
+After reporting the daily context, ask the user exactly this question:
 
 > **Would you like Ollama to run a systems check?**
 > This will scan your recent notes and run the following with your local AI (no cloud):
@@ -20,11 +20,11 @@ After reporting the daily context, ask Rob exactly this question:
 >
 > Type **Y** to run all, **Y youtube**, **Y health**, **Y cleanup** for specific ones, or **N** to skip.
 
-## Step 3 — If Rob says Y (any variant)
+## Step 3 — If user says Y (any variant)
 Run the relevant scripts from `.claude/scripts/`:
 - YouTube: `python ".claude/scripts/youtube_processor.py"`
-- Health: the health hook already handles this — just remind Rob to check the Fainting Log and Back Pain Log
+- Health: the health hook already handles this — remind the user to check the Fainting Log and Back Pain Log
 - Cleanup: `python ".claude/scripts/cleanup_second_brain.py"`
 
 ## Step 4 — Hand off
-After processing, tell Rob what was done and what his active focus should be for this session.
+After processing, tell the user what was done and what their active focus should be for this session.
