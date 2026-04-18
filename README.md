@@ -31,7 +31,7 @@ That's it. Use the templates when you create new notes.
 
 ---
 
-## Level 2 — Second Brain + AI automation
+## Level 2 — Second Brain + offline AI with Openbrain
 
 Adds local AI processing via Ollama and Claude Code hooks.
 
