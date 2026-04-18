@@ -1,30 +1,44 @@
-# /launch — Daily Startup
+# /launch — Daily Startup (customize this)
 
-Run this at the start of any session. Does the following in order:
+This is a template. Replace the steps below with your own daily startup routine.
 
-## Step 1 — Daily context
-Read today's daily note from `3. Daily/YYYY-MM-DD.md` (use today's date).
-Report back:
-- What's in the `> [!tip] 🤖 Current Focus` callout
-- Any unprocessed brain dump bullets worth flagging
-- Any `#health` tagged entries that haven't been logged yet
+---
 
-## Step 2 — Ask about Ollama processing
-After reporting the daily context, ask the user exactly this question:
+## What this command should do for YOU
 
-> **Would you like Ollama to run a systems check?**
-> This will scan your recent notes and run the following with your local AI (no cloud):
-> - 🎥 **YouTube queue** — find bare YouTube URLs in your last 7 days of daily notes + Inbox, fetch transcripts, process into vault notes
-> - 🏥 **Health log check** — find any `#health` / `#back-pain` / `#health/fainting` entries not yet in a log
-> - 🧹 **Note cleanup** — flag orphaned notes, untagged captures, empty templates
->
-> Type **Y** to run all, **Y youtube**, **Y health**, **Y cleanup** for specific ones, or **N** to skip.
+Think about what you want Claude to check every time you start a session:
 
-## Step 3 — If user says Y (any variant)
-Run the relevant scripts from `.claude/scripts/`:
-- YouTube: `python ".claude/scripts/youtube_processor.py"`
-- Health: the health hook already handles this — remind the user to check the Fainting Log and Back Pain Log
-- Cleanup: `python ".claude/scripts/cleanup_second_brain.py"`
+- What's your current focus? (a callout in your daily note, a project, a goal)
+- What automations do you want to run? (YouTube queue, health logs, inbox triage)
+- What context does Claude need before you start working?
+
+---
+
+## How to build your own
+
+1. Edit this file with your actual workflow
+2. Save it to `.claude/commands/launch.md` in your vault
+3. Symlink `.claude/commands/` to `~/.claude/commands/` (see README setup)
+4. Type `/launch` in Claude Code to run it
+
+---
+
+## Example structure
+
+```markdown
+## Step 1 — Read context
+Read today's daily note. Report what's in my current focus callout.
+
+## Step 2 — Ask about automation
+Ask if I want to run: [your scripts here]
+
+## Step 3 — Run scripts
+If yes, run: [your script paths here]
 
 ## Step 4 — Hand off
-After processing, tell the user what was done and what their active focus should be for this session.
+Tell me what was done and what to focus on.
+```
+
+---
+
+Build it around your life, not someone else's.
