@@ -1,0 +1,986 @@
+1. 🎯 Second Brain🧠\12 keys to the stoic art of stillness.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\12 Problems.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\1Password CLI Setup (Windows).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\20.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\2024 taxs.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\2025 Colorado vehicle registration.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\2025 grow.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\2025 Tax Filing Summary.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\2025 Tax Filing.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\2026 secret flipper zero apps.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\2026 Tax Strategy — Rob LLC + Deductions System.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\2026.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\26.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\3d print projects.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\40 + program.md: EDITED → archives
+1. 🎯 Second Brain🧠\4x4 beginner garden.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\90 90 essentric (ir) internal rotaion.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\About me - Rob.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\about.me.md: EDITED → archives
+1. 🎯 Second Brain🧠\ac schedule.md: EDITED → archives
+1. 🎯 Second Brain🧠\ACE as Frontmatter — Validation 2026-04-17.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Acrobatics.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Admin meeting.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\agar slurry.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\agent only social network.md: EDITED → archives
+1. 🎯 Second Brain🧠\AI cheat sheet.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\AI Decision Tree.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ai learing.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\AI Stack Infographic.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\AI Station.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\AI Vault Direction — North Star.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Ai video take away.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\AI with obsidian.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\AI.md: EDITED → archives
+1. 🎯 Second Brain🧠\ai.skills.md: EDITED → archives
+1. 🎯 Second Brain🧠\Airbnb info.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Alex and Corey meeting.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Alex Whittier.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Alfred Cheat sheet.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Alfred.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\all about aborts.md: EDITED → archives
+1. 🎯 Second Brain🧠\all access therapy.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Allan Richardson.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Amy PT.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Ancient Myths.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Andrew Huberman video.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Andrew Huberman.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\anthropic gave ai agents open claw power.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Antonín Dvořák.md: EDITED → archives
+1. 🎯 Second Brain🧠\Anunnaki.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Apex denver marketing research.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Apex Denver Staff List.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\APEX Denver weekly Meeting Notes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\APEX Denver.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Apex events costs.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Apex idea.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Apex internet and phone.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Apex marketing documents.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Apex pads.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\APEX Routing Queue — 2026-04-21.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Apex Saturday.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\APEX school of movement.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Apex sketch up.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\APEX Speed AR — UX Review + Improvement Ideas.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\APEX Speed Run — 2026 Crowdfunder.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\APEX Speed Run — App Feature Roadmap.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\APEX Spring Floor.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Apex Sunday coaching.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Apex thursday coaching.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\APEX.md: EDITED → archives
+1. 🎯 Second Brain🧠\APEXDenver Warehouse.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\apexdenver website.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Apple questions.md: EDITED → archives
+1. 🎯 Second Brain🧠\Apple Reminders Triage — 2026-04-21.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\apples.md: EDITED → archives
+1. 🎯 Second Brain🧠\Apr.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Architect AI.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ardv 2025.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ardv Boston 2025.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Ardv emailed parents.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Artificial Intelligence.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ASR Deep Research — Crowdfunding & DeSci Strategy.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ASR Juicebox Treasury — Implementation Guide.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ASR Marketing — Equity Launch Email Series.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ASR Movement Data Pipeline — DeSci Technical Spec.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ASR Reward Tiers — DeSport Equity Draft.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ASR Skool Hub — Curriculum & Community Design.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Astrology Daily Script.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Atomic habits by James clear.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Aug.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\austin ac project.md: EDITED → archives
+1. 🎯 Second Brain🧠\Axolotl Salamanders.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Ayahuasca WTF is up with DMT.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Back pack I want but need to wait for… idk.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Back Pain Log.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Back pain project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Back pain write up.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Balfour Declaration.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Band Testing.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Bechdel test.md: EDITED → archives
+1. 🎯 Second Brain🧠\beeping Leash.md: EDITED → archives
+1. 🎯 Second Brain🧠\Belmar slide.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Best productivity Mac App Alfred set up.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Best Stretches for low back pain McGill.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Bethel and rob disagreements.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\bethel health notes.md: EDITED → archives
+1. 🎯 Second Brain🧠\Bethel Lindsley notes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\bethel lindsley.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\bethel rant.md: EDITED → archives
+1. 🎯 Second Brain🧠\Bin ladens letter.md: EDITED → archives
+1. 🎯 Second Brain🧠\Bing card jam.md: EDITED → archives
+1. 🎯 Second Brain🧠\birthday page.md: EDITED → archives
+1. 🎯 Second Brain🧠\Birthday party 2.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Bit defender.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\blah blah.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Blinkist.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Blinks.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Body Check Shortcut Setup.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\body check.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Body Doubling.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Body hacks body cheat codes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\BOOKS.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Boom Room.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Boston ARDV.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Bow Juggler.md: EDITED → archives
+1. 🎯 Second Brain🧠\Brain Dump Action System.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Brass Monkey cold exposure.md: EDITED → archives
+1. 🎯 Second Brain🧠\Brazilian cheese bread.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\bread recipe.md: EDITED → archives
+1. 🎯 Second Brain🧠\Breaker box.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Breath work.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Brett Schihl.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Buck mason.md: EDITED → archives
+1. 🎯 Second Brain🧠\building a server.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Building an infrared sauna.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\building materials.md: EDITED → archives
+1. 🎯 Second Brain🧠\Building the Second Brain by Tiago Forte.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Calendar fix.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Call with Brody Miller.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Call with karen schihl.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\camp ad script.md: EDITED → archives
+1. 🎯 Second Brain🧠\camps page.md: EDITED → archives
+1. 🎯 Second Brain🧠\car mod.md: EDITED → archives
+1. 🎯 Second Brain🧠\car theory.md: EDITED → archives
+1. 🎯 Second Brain🧠\card games.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Care coaching notes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\casing layer.md: EDITED → archives
+1. 🎯 Second Brain🧠\Cat Cow.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\cellular data hack.md: EDITED → archives
+1. 🎯 Second Brain🧠\Character creation.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\chasetag notes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\chat gbt.md: EDITED → archives
+1. 🎯 Second Brain🧠\cheat sheet click up.md: EDITED → archives
+1. 🎯 Second Brain🧠\Cheat sheet.md: EDITED → archives
+1. 🎯 Second Brain🧠\Chinampas of mexico.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\chuga shilajit.md: EDITED → archives
+1. 🎯 Second Brain🧠\Circus page.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Circus.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Citadel — Agent Orchestration.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\claude cheat sheet.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\claude code is now free with ollama.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Claude Memory — Obsidian Connection.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Claude Usage Tracker.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Claw Code Troubleshooting.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Clawdbot.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\clean syringe.md: EDITED → archives
+1. 🎯 Second Brain🧠\Coach conversations.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Coach development booklet by Jesse Danger.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\coach sean hannah.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\coaches.md: EDITED → archives
+1. 🎯 Second Brain🧠\Coaching calendar.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\cognitive priming.md: EDITED → archives
+1. 🎯 Second Brain🧠\cold approaches for asking out.md: EDITED → archives
+1. 🎯 Second Brain🧠\Colorado movement community.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Colorado NatJam.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\command prompt.md: EDITED → archives
+1. 🎯 Second Brain🧠\commander.md: EDITED → archives
+1. 🎯 Second Brain🧠\Comp notes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Competition's.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\composting.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Concentra®.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\connotation.md: EDITED → archives
+1. 🎯 Second Brain🧠\conscious, connected breathing.md: EDITED → archives
+1. 🎯 Second Brain🧠\contract for Chase tag.md: EDITED → archives
+1. 🎯 Second Brain🧠\Conversation with Lee.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\coo dashboard.md: EDITED → archives
+1. 🎯 Second Brain🧠\Cooking.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\core lovers.md: EDITED → archives
+1. 🎯 Second Brain🧠\Core system prompt for your QwenStacy.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\coretypes.md: EDITED → archives
+1. 🎯 Second Brain🧠\Covert Movement Art — Parkour Infrastructure Project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\CRAFT AI NOTEBOOK - SECOND BRAIN SYSTEM PROMPT.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Created Claude Code Obsidian setup documentation file.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\creating assets.md: EDITED → archives
+1. 🎯 Second Brain🧠\Creator App Project — Dwight build & AI routing.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Creator App Project — Project AI chat.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Creator App v2 — Vision brief.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Creator Hub — Dwight build & AI routing.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Creator Hub — Project AI chat.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Creator Hub — R1 Protocol Research.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Cursor.md: EDITED → archives
+1. 🎯 Second Brain🧠\cyber deck.md: EDITED → archives
+1. 🎯 Second Brain🧠\Cyber security and AI — research reference list.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Daily #whiteboard.md: EDITED → archives
+1. 🎯 Second Brain🧠\Daily movement.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\daily note.md: EDITED → archives
+1. 🎯 Second Brain🧠\daily stoic.md: EDITED → archives
+1. 🎯 Second Brain🧠\daily_astrology.py (Windows).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\dailyword.md: EDITED → archives
+1. 🎯 Second Brain🧠\day 5 of open claw.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\day of the dead.md: EDITED → archives
+1. 🎯 Second Brain🧠\Dec.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Delena Rob meeting.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Denver’s first parkour park.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Description blurb.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Diaphonizations.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\diary of a ceo.md: EDITED → archives
+1. 🎯 Second Brain🧠\DIY parkour park project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\DMT and the soul of prophecy.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\DMT the spirit molecule.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\DMT.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Doctors visit.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Don't Stretch your sciatic nerve.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Dr adam dementia neurologist.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Dr. Stuart McGill.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Draw Box.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Dream Journal 1.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Dream Journal.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\dreamjounal.md: EDITED → archives
+1. 🎯 Second Brain🧠\Dumpster diving.md: EDITED → archives
+1. 🎯 Second Brain🧠\Dungeon crawler Carl.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Dungeon Crawler Karl.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Dvorak.md: EDITED → archives
+1. 🎯 Second Brain🧠\Dwight (Device).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Easter egg hunt.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Edit.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Egg welcome email.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Electrical.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ELEGOO Uno R3 Super Starter Kit.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Elon Musk.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Email Management Gmail.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Email organization.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Entrepreneur.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Event 1.md: EDITED → archives
+1. 🎯 Second Brain🧠\event 2 maps rave.md: EDITED → archives
+1. 🎯 Second Brain🧠\Exercise.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Exploring pain by David Butler.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Exudates.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Fainting - 2026-04-15.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Fainting - 2026-04-18.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Fainting Log.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Fan xpo.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Faux journaling.md: EDITED → archives
+1. 🎯 Second Brain🧠\Feb.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Felix de Rosa.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\feynman lectuers on physics volume three.md: EDITED → archives
+1. 🎯 Second Brain🧠\field capacity.md: EDITED → archives
+1. 🎯 Second Brain🧠\Fill in the Planks.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Filmon.md: EDITED → archives
+1. 🎯 Second Brain🧠\Firestorm academy.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\first poi moves.md: EDITED → archives
+1. 🎯 Second Brain🧠\Flawless email.md: EDITED → archives
+1. 🎯 Second Brain🧠\Flexibility Goals.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Flexibility.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\flipper zero.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Focus Buddy App Project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Focus mode.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Ford Focus 2012.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Forge with Kyle 2.md: EDITED → archives
+1. 🎯 Second Brain🧠\Forge with Kyle.md: EDITED → archives
+1. 🎯 Second Brain🧠\forms apex website.md: EDITED → archives
+1. 🎯 Second Brain🧠\Forward lunge.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\free ebooks.md: EDITED → archives
+1. 🎯 Second Brain🧠\Freedom in motion trip.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Freedom in motion.md: EDITED → archives
+1. 🎯 Second Brain🧠\Freerunning Goals.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Fridge air microwave warranty information.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Friend quotes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Fucking bags.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\game creation.md: EDITED → archives
+1. 🎯 Second Brain🧠\Game theory.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Games.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Garden journal.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Garden notes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\General Internet AT&T Information.md: EDITED → archives
+1. 🎯 Second Brain🧠\Genetics.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Geneva Conventions.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\GGrecovery.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Gifts 1.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Gifts.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Gin.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ginger ale recipe.md: EDITED → archives
+1. 🎯 Second Brain🧠\Good morning.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Graham Hancock.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Grammarly.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\greenhouse.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Gromm.md: EDITED → archives
+1. 🎯 Second Brain🧠\Guided Wim, Hoff breathing.md: EDITED → archives
+1. 🎯 Second Brain🧠\Gym Shit.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Gym sponsor.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\H-Being a great leader.md: EDITED → archives
+1. 🎯 Second Brain🧠\Hacks.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Halloween fireworks.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Hallucinogens as hard science, the adrenochrome hypothesis for the biogenesis of schizophrenia.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Hangout with bryan.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\harmonica lessons.md: EDITED → archives
+1. 🎯 Second Brain🧠\haven manet ip mesh radio.md: EDITED → archives
+1. 🎯 Second Brain🧠\Headspace Netflix guide.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Health Benifits script 2.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Health Benifits script.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Health Events Log.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\health insurance.md: EDITED → archives
+1. 🎯 Second Brain🧠\Health Tracking — Gut Log.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\hemeroid doctor appointment.md: EDITED → archives
+1. 🎯 Second Brain🧠\Hermes AI — Phase 3 Architecture.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Herniated disc.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\hidden half of l-theanne  body.md: EDITED → archives
+1. 🎯 Second Brain🧠\home computer build.md: EDITED → archives
+1. 🎯 Second Brain🧠\Homelab Build Plan — Linux PC Integration.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Homelab Multi-Node Setup with Recycled Hardware.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Homepage.md: EDITED → archives
+1. 🎯 Second Brain🧠\hours to budget for John Malachi.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Housing and rent.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\How to Build Great Soil - A Soil Science Masterclass with Dr. Elaine Ingham.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\How to control your sympathetic nervous system wim hof full interview.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\How to grow lion’s maine mushrooms..md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\How to grow lion’s maine mushrooms_.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\How to grow mushrooms.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\how to make apple pie.md: EDITED → archives
+1. 🎯 Second Brain🧠\How to sprint.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\How unmet needs shape our health and behavior.md: EDITED → archives
+1. 🎯 Second Brain🧠\HU=GO.md: EDITED → archives
+1. 🎯 Second Brain🧠\Hub Merge — Risk Review 2026-04-17.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Human Anatomy.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\I hit my knee really hard journal.md: EDITED → archives
+1. 🎯 Second Brain🧠\impromptu.md: EDITED → archives
+1. 🎯 Second Brain🧠\Indoor plants.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\infrared sauna.md: EDITED → archives
+1. 🎯 Second Brain🧠\Injury Tracking.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\installing Ollama and claude code.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Internet apex demver.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\internet.md: EDITED → archives
+1. 🎯 Second Brain🧠\interstellar.md: EDITED → archives
+1. 🎯 Second Brain🧠\Intro to Parkour.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Introduction to psychedelics for chronic pain.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Investing.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Jake Van Clief — ICM and Model Workspace Protocol.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Jan.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\january 1st staff and community update document.md: EDITED → archives
+1. 🎯 Second Brain🧠\jared komatz private.md: EDITED → archives
+1. 🎯 Second Brain🧠\Jared Nahulu.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Jarod Komatz meeting notes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Jarvis.md: EDITED → archives
+1. 🎯 Second Brain🧠\Jerry Simpson.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\jesses don’t do not dos.md: EDITED → archives
+1. 🎯 Second Brain🧠\Jessica massage.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Joe apex.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Joe Rogan.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\joey notes.md: EDITED → archives
+1. 🎯 Second Brain🧠\Josh Dahn.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 02 August.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 02 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 02 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 02 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 03 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 04 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 04 March.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 05 August.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 05 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 05 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 06 August.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 06 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 06 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 07 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 07 November.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 08 November.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 08 October.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 09 August.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 09 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 09 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 09 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 09 November.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 10 August.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 10 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 10 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 10 November.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 11 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 11 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 11 November.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 12 August.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 12 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 12 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 13 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 13 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 13 March.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 13 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 14 March.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 14 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 15 April.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 15 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 15 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 16 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 16 March.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 16 November.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 17 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 17 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 17 March.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 18 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 18 March.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 18 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 19 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 20 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 20 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 20 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 20 September.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 21 March.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 21 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 21 November.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 21 September.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 22 February.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 22 March.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 22 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 22 September.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 23 April.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 23 February.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 23 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 23 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 23 October.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 23 September.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 24 April.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 24 August.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 24 February.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 24 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 24 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 24 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 25 October.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 26 April.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 26 February.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 26 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 26 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 26 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 27 April.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 27 August.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 27 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 27 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 27 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 28 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 28 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 28 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 28 October.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 29 April.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 29 August.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 29 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 29 June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 30 April.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 30 August.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 30 March.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 30 May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 30 September.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Journal 31 July.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\JRE.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Juggling.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Jul.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Julian.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Jun.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Jury duty.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Justin Taylor.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Kagaroo toss game.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Karen Schihl.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Kay and Rob chill 2.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Kay and Rob chill.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Ken private lesson.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Ken Private.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Kenneth Koa.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Kettle bell cert.md: EDITED → archives
+1. 🎯 Second Brain🧠\Key lock.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\king song s22.md: EDITED → archives
+1. 🎯 Second Brain🧠\KMoms Medication list.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Knee bang.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\komatz, schihl, goodridge meeting 1.md: EDITED → archives
+1. 🎯 Second Brain🧠\Kratky hydroponic tomato system-.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\L-theanine.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\land man.md: EDITED → archives
+1. 🎯 Second Brain🧠\language is forms our perception of time.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\lasagna recipe.md: EDITED → archives
+1. 🎯 Second Brain🧠\Lawrence halprin.md: EDITED → archives
+1. 🎯 Second Brain🧠\Le Offering.md: EDITED → archives
+1. 🎯 Second Brain🧠\lead funnel.md: EDITED → archives
+1. 🎯 Second Brain🧠\Leadership.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Leaf project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\learning.md: EDITED → archives
+1. 🎯 Second Brain🧠\Left knee pain.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Lesson.md: EDITED → archives
+1. 🎯 Second Brain🧠\Lethal Company.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Letter Kenny.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Letter to bethel 2.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Letter to bethel.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Letter to the community.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Letters to my former apartment part 2.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Life goals.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\life.md: EDITED → archives
+1. 🎯 Second Brain🧠\Linux PC Discovery.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Live casing.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\living soil.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\lol.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\lost remedies.md: EDITED → archives
+1. 🎯 Second Brain🧠\Low effort wins.md: EDITED → archives
+1. 🎯 Second Brain🧠\m5 stick.md: EDITED → archives
+1. 🎯 Second Brain🧠\Mac (Device).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\magic the gathering.md: EDITED → archives
+1. 🎯 Second Brain🧠\Magician mentalist.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Magician.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\make your own poi.md: EDITED → archives
+1. 🎯 Second Brain🧠\Mar.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Marcus Aurelius.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Marijuana and cognitive decline.md: EDITED → archives
+1. 🎯 Second Brain🧠\Marijuana.md: EDITED → archives
+1. 🎯 Second Brain🧠\marketing project.md: EDITED → archives
+1. 🎯 Second Brain🧠\María Sabina.md: EDITED → archives
+1. 🎯 Second Brain🧠\master prompt for qwen stacy.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Master prompt.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Master Splinter.md: EDITED → archives
+1. 🎯 Second Brain🧠\May.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\McGill, big three.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Mead.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Meal planning.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Meditations by marcus Aurelius.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Meditations.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Meeting notes 2024.md: EDITED → archives
+1. 🎯 Second Brain🧠\meeting notes 9 20.md: EDITED → archives
+1. 🎯 Second Brain🧠\Meeting Notes.md: EDITED → archives
+1. 🎯 Second Brain🧠\meeting with Alex Whittier (maps,rave).md: EDITED → archives
+1. 🎯 Second Brain🧠\meeting with Bryan.md: EDITED → archives
+1. 🎯 Second Brain🧠\meeting with Chris and zach.md: EDITED → archives
+1. 🎯 Second Brain🧠\Meeting with jill.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Meeting with Ryan and Bethel.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Membership pricing descriptions.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\MeshCore RAK4630 Harbor Breeze Node.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\MF Naming Exceptions Ledger.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\MF-AI.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Microdose.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\million dollar gym.md: EDITED → archives
+1. 🎯 Second Brain🧠\Mirror Therapy for Phantom Limb Pain.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Missions.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Mom notes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Moms Bloodwork Results.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Moms health tracking Medication list.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Moms Medication list.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Moms Microdose Research.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\moms Nutrition.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Monaco and Cornell.md: EDITED → archives
+1. 🎯 Second Brain🧠\Mono Tasking.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Monthly questions as an owner.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\morning routine.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Movement Map — UX Review + Improvement Ideas.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\movement mentors workshop.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Movement mentors.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Movies.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Movment Mentors.md: EDITED → archives
+1. 🎯 Second Brain🧠\Mtg.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\mushroom anatomy.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Mushroom grow.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\mushroom theory.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Mushrooms.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\My ADHD ToolBox.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\My bbq.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\My book.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\my brand.md: EDITED → archives
+1. 🎯 Second Brain🧠\My Family tree.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\my first product.md: EDITED → archives
+1. 🎯 Second Brain🧠\My first YouTube video.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\My Hair cuts.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\my labratory.md: EDITED → archives
+1. 🎯 Second Brain🧠\My needs.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\My Principles.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\My Second brain.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\My social media platform idea.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\My test key OpenAI platform.md: EDITED → archives
+1. 🎯 Second Brain🧠\my world chase tag stories.md: EDITED → archives
+1. 🎯 Second Brain🧠\Mycology.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\myths.md: EDITED → archives
+1. 🎯 Second Brain🧠\n8n runs my entire homelab.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Natal Chart.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Nervous System.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Never Forget Anything.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\next changes for website.md: EDITED → archives
+1. 🎯 Second Brain🧠\Niacin flush.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Niacin supplement is schizophrenia, Hit two birds with one stone.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Niacin- respondent subset of schizophrenia - a therapeutic review.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Niacin.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\nico rave apex denver.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Nicola Tesla.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Nicotine Cannabis Psilocybin Syncope Research.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\nightime routine.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Nitrogen fixers.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\No beat course.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\note label syntax.md: EDITED → archives
+1. 🎯 Second Brain🧠\notes.md: EDITED → archives
+1. 🎯 Second Brain🧠\nov 15 2023.md: EDITED → archives
+1. 🎯 Second Brain🧠\Nov.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Nurture vs Nature.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\nutrition.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Oat Milk Rice pudding Brûlée.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Obsidian AI Plugins — Triage 2026-04-17.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\obsidian cheat sheet.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Obsidian.md: EDITED → archives
+1. 🎯 Second Brain🧠\Oct.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\october monthly note challenge.md: EDITED → archives
+1. 🎯 Second Brain🧠\Ollama Cleanup Prompts 2026-04-17.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\open claw.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Out run speed course explanation.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\outdoor class and jam.md: EDITED → archives
+1. 🎯 Second Brain🧠\outrun notes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Outrun zach and rob visit.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Owners meeting.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\packing list.md: EDITED → archives
+1. 🎯 Second Brain🧠\Pain book.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\pain journal.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\palestine notes.md: EDITED → archives
+1. 🎯 Second Brain🧠\Parkour games.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Parkour generations, Lancaster.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\parkour page.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Parkour project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Parkour.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\party time.md: EDITED → archives
+1. 🎯 Second Brain🧠\Pastafarian.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Pastafarianism.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\pasteurization.md: EDITED → archives
+1. 🎯 Second Brain🧠\People\Ben.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\People\Egg.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\People\Joey.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\People\Lucas.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\People\PE Coach.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\People that relate to my personality type (ENFP-T).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Permaculture.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Perplexity ai.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\personal ai.md: EDITED → archives
+1. 🎯 Second Brain🧠\Personality type ENFP - T.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Peter Parker personality.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Phil o thybin.md: EDITED → archives
+1. 🎯 Second Brain🧠\Physical therapy buisness idea.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Pick up lines.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Pike Stretch.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\PK goals.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\PKbot — Design Library.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\PKbot — Evidence Library.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\PKbot — Funding Pathways.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\PKbot — Pilot City Tracker.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\PKbot — Proposal Playbook.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\PKbot — Risks and Guardrails.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\PKbot — UX Review + Improvement Ideas.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\PKbot — Website IA.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\PKbot.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Placebo effect.md: EDITED → archives
+1. 🎯 Second Brain🧠\places I want to go.md: EDITED → archives
+1. 🎯 Second Brain🧠\Places.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Plants notes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Plants.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Poi.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\point of performance.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Politics.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Pomodoro.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Prepare mushrooms.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Princess Bride.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\private lesson page.md: EDITED → archives
+1. 🎯 Second Brain🧠\Project ideas.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Project start list.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Project tripod.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Project- Build a Mesh network node.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Project- create a tea bar.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Project- launch focus app.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Project- YouTube Channel Home Lab Build.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\projects.md: EDITED → archives
+1. 🎯 Second Brain🧠\proper surface conditions.md: EDITED → archives
+1. 🎯 Second Brain🧠\Property Hunt.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Psilocybe cubensis.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\psoas stretch.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\psychedelics log.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Psychedelics today.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Psychology.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Put your head down and work hard.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Q1.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Q2.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Q3.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Q4.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Quotes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\qwen stacy.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\R- Crow Calling.md: EDITED → archives
+1. 🎯 Second Brain🧠\R. Gordon Wasson.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\raccoon doodles.md: EDITED → archives
+1. 🎯 Second Brain🧠\Randall Carlson.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Random quotes 1.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Random quotes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Raspberry Pi — AI data manager vision.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Read on leaves, generally means a phosphorus deficiency at least with….md: EDITED → archives
+1. 🎯 Second Brain🧠\Reading.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Real Estate.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\recipes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\recontextualize.md: EDITED → archives
+1. 🎯 Second Brain🧠\Red Lotus.md: EDITED → archives
+1. 🎯 Second Brain🧠\Rehab.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Reinforcement Learning.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Relationships.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Remindian Stability Freeze Checklist.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Reoccurring Dreams 1.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Reoccurring Dreams.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\research.md: EDITED → archives
+1. 🎯 Second Brain🧠\RetroPi gaming machine.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Rhizomorphic.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\rice bucket.md: EDITED → archives
+1. 🎯 Second Brain🧠\Rick Strassman.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Rights of Passage.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Rob brand.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Rob Data Footprint HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Rob Data Footprint — Benchmark Patterns.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Rob Data Footprint — Ingestion Playbook.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Rob Data Footprint — Schema.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Rob Data Footprint — Sources Map.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Rob Data Footprint — Top Lists Framework.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Rob Data Footprint — YouTube Collection Plan.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\rob knee injury claim.md: EDITED → archives
+1. 🎯 Second Brain🧠\rob Polly.md: EDITED → archives
+1. 🎯 Second Brain🧠\<Vault Owner> — Writing Voice Profile.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\rob.md: EDITED → archives
+1. 🎯 Second Brain🧠\Robberyskillz.md: EDITED → archives
+1. 🎯 Second Brain🧠\Robert G Wright.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\<Vault Owner> — Aliases and Socials.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\<Vault Owner> — Interest Domains (PARA).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\<Vault Owner>.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Robs Birthday party.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\robs custom skills.md: EDITED → archives
+1. 🎯 Second Brain🧠\Rob’s ceremony.md: EDITED → archives
+1. 🎯 Second Brain🧠\Rogue Bike Project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Roller skate bag strap.md: EDITED → archives
+1. 🎯 Second Brain🧠\rollerblades.md: EDITED → archives
+1. 🎯 Second Brain🧠\Routines.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ryan doris.md: EDITED → archives
+1. 🎯 Second Brain🧠\Ryan Ford.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ryan questions.md: EDITED → archives
+1. 🎯 Second Brain🧠\Ryan s.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ryan salerno.md: EDITED → archives
+1. 🎯 Second Brain🧠\Ryan’s recipes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\S 22 attachment fairing plates.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\s.parkour.md: EDITED → archives
+1. 🎯 Second Brain🧠\s.second brain course.md: EDITED → archives
+1. 🎯 Second Brain🧠\s.second brain.md: EDITED → archives
+1. 🎯 Second Brain🧠\S20-AI-Node-Cheatsheet.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\santiago letter of recommendation.md: EDITED → archives
+1. 🎯 Second Brain🧠\Saved Photo.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Saving the rainforest.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\say what you mean.md: EDITED → archives
+1. 🎯 Second Brain🧠\School.md: EDITED → archives
+1. 🎯 Second Brain🧠\Sciatic Nerve.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Sean Hannah.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Security.md: EDITED → archives
+1. 🎯 Second Brain🧠\Seed snails.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Self assembling products with DNA oragami.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Sep.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\sessions academy of movement.md: EDITED → archives
+1. 🎯 Second Brain🧠\Shirt design.md: EDITED → archives
+1. 🎯 Second Brain🧠\Short Cuts.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Shortbread.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\shortcuts.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Shroomery - Magic Mushrooms (Shrooms) Demystified.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Sirius star.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Skateboarding.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\skating.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Skill evaluation V2.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Skill JAM.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Skool.md: EDITED → archives
+1. 🎯 Second Brain🧠\Sling or sling shot with whip or crackle.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Slipbox Cleanup Log — 2026-04-21.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Slipbox Deferred Queue — 2026-04-21.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Snag.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\soil food web.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Soil.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Solo table Theory.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Spanish Learning.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Spawn.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\speed seminar.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Spinal Extention.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Spirituality.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\SPL ticket.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\SpongeBob AI Meme.md: EDITED → archives
+1. 🎯 Second Brain🧠\Spot map denver parkour challenges.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Steven barlet.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\strawberries.md: EDITED → archives
+1. 🎯 Second Brain🧠\Stretches.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Stunts mark.md: EDITED → archives
+1. 🎯 Second Brain🧠\subclinical pellagra(vitamin b3 Deficiency) Dr.Berg.md: EDITED → archives
+1. 🎯 Second Brain🧠\substrate.md: EDITED → archives
+1. 🎯 Second Brain🧠\Sugar.md: EDITED → archives
+1. 🎯 Second Brain🧠\Suggestions.md: EDITED → archives
+1. 🎯 Second Brain🧠\Sumerians.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Summer heat Fundraiser.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\sunlight and nutrition.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Supple back project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Tailscale + SSH setup.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Task System Research — 2026-04-20.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Task Weekly Review — 2026-04-21.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\team journal.md: EDITED → archives
+1. 🎯 Second Brain🧠\team program.md: EDITED → archives
+1. 🎯 Second Brain🧠\Team questions-.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\test test wher u at.md: EDITED → archives
+1. 🎯 Second Brain🧠\test.md: EDITED → archives
+1. 🎯 Second Brain🧠\The 8 I’d Really Rather You Didn’ts.md: EDITED → archives
+1. 🎯 Second Brain🧠\The creative act.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\The game.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\The myth of normal by dr Gabor maté.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\The platform.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\The porn myth.md: EDITED → archives
+1. 🎯 Second Brain🧠\The sapier Warf Hypothesis.md: EDITED → archives
+1. 🎯 Second Brain🧠\the spot dyno- mit.md: EDITED → archives
+1. 🎯 Second Brain🧠\The Stallion Theory.md: EDITED → archives
+1. 🎯 Second Brain🧠\The Stoic Art Of Not Caring What People Think.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\The Trip that changed medical history.md: EDITED → archives
+1. 🎯 Second Brain🧠\Theories & concepts.md: EDITED → archives
+1. 🎯 Second Brain🧠\Therapy.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\thing I want.md: EDITED → archives
+1. 🎯 Second Brain🧠\Thinking about Stoicism and the downsides of.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Thought Library.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\three sisters plants.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\TKT-2026-0505-001 — Medicaid + Denver Health Intake.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\TKT-2026-0505-002 — Zocdoc General Appointment.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\TKT-2026-0505-003 — Obsidian Project Recovery.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\TKT-2026-0505-004 — PKbot Command Follow-through.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\TKT-2026-0505-005 — Dwight Parity Sync Check.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\TKT-2026-0508-001 — S20 SSH Key Install + App Mirroring.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\TKT-2026-0508-002 — Voice App + Movement Map Quick Wins.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\TKT-2026-0508-003 — PKbot MVP — Proposal Generator.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Todo.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Tofu, fried rice.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\tomatos.md: EDITED → archives
+1. 🎯 Second Brain🧠\top 5 favorite ADHD Stratigies.md: EDITED → archives
+1. 🎯 Second Brain🧠\Training log.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Training 🪵.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\travel food.md: EDITED → archives
+1. 🎯 Second Brain🧠\Travel guide.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Tricking Goals.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Tricking.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\trip journal.md: EDITED → archives
+1. 🎯 Second Brain🧠\Trip notes random entry 1.md: EDITED → archives
+1. 🎯 Second Brain🧠\Tristan Spainhower.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Trophies and medals.md: EDITED → archives
+1. 🎯 Second Brain🧠\Turkey thing.md: EDITED → archives
+1. 🎯 Second Brain🧠\TV Shows.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\types of mold.md: EDITED → archives
+1. 🎯 Second Brain🧠\Untitled 1 1.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Untitled 1.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Untitled 2.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Untitled.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Uspk yearly meeting 2023.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\V Lutz (Emily fleet).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\vagrant senses.md: EDITED → archives
+1. 🎯 Second Brain🧠\Vault Security Audit 2026-04.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Vet appointment.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Video about evidence for ancient civilizations and mass extinction events.md: EDITED → archives
+1. 🎯 Second Brain🧠\Video project three speed runs overlay finish start.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Video projects.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Vizzini.md: EDITED → archives
+1. 🎯 Second Brain🧠\Voice App — UX Review + Improvement Ideas.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Voting.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\wall stairing.md: EDITED → archives
+1. 🎯 Second Brain🧠\Watch list - Suggestions.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Watch list.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\water.md: EDITED → archives
+1. 🎯 Second Brain🧠\Wct concepts and team notes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\wct logistics 2025.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Wct practice.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Webinar.md: EDITED → archives
+1. 🎯 Second Brain🧠\website.md: EDITED → archives
+1. 🎯 Second Brain🧠\Welding Class.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Welding notes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Welding recipt.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Welding.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Wellbutrin.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\What board.md: EDITED → archives
+1. 🎯 Second Brain🧠\Whisper Drafting.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\whiteboard (11).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\whiteboard (12).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\whiteboard (16).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\whiteboard (17).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\whiteboard (3).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\whiteboard (4).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\whiteboard (5).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\whiteboard.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Whittle projects.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\why elon musk started a school at his house.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\why is rob stresses.md: EDITED → archives
+1. 🎯 Second Brain🧠\why you cant articulate like you think.md: EDITED → archives
+1. 🎯 Second Brain🧠\wifi extender.md: EDITED → archives
+1. 🎯 Second Brain🧠\Wikiverse.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Wim Hof breathing technique.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Wim Hof.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Wise appointment 1.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Wise appointment.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Word games.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Work PC (Device).md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Xmas shopping list.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Years.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Your only job is to listen and ask clarifying questions. Keep them….md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\YouTube Ep 01 — Building My Home Lab From Zero.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\youtube master doc.md: EDITED → archives
+1. 🎯 Second Brain🧠\YouTube.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Zach and Rob meeting.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Zach Meeting.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\zen planner apex.md: EDITED → archives
+1. 🎯 Second Brain🧠\zero day hacks.md: EDITED → archives
+1. 🎯 Second Brain🧠\Zettelkasten Obsidian Tutorial.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\Zettlekasten method.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\ǂ ClickUp.md: EDITED → archives
+1. 🎯 Second Brain🧠\✱ 3D Print HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Agent Autonomy Profile — Rob Trusted Vault.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ AI Architecture HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ AI Orchestrator Project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ AI Workstation HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ AI.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Anthropic Skills — Structure Adoption.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ APEX Drive PARA Map.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ APEX drive_path maintenance.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ APEX HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ APEXbot Project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ API Key Setup — Mac to Dwight.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Apps I Want to Make.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Astrology HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ August.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Back Pain HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Cheat Sheet HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Claude.md: EDITED → archives
+1. 🎯 Second Brain🧠\✱ Clippings Schema Map.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Creation HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Creator App Project MOC.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Creator Hub MOC.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Cross-Environment File System Project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Dev Server Security + Shannon Plan.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Dream Journal HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Drive-Obsidian Sync Protocol.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Finance.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Gifts & Trades HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Hobbies.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Home Lab HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Ideas HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Ideas.md: EDITED → archives
+1. 🎯 Second Brain🧠\✱ IT Ticket Queue.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ January.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Journal HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ June.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Languages HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ March.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Mj HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Mobile Meeting Capture Workflow.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Mom Health HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Movement Layer Map App.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ My Health HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Note taking.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ November.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Open Brain Master Plan.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ PARA + Rob File Architecture Project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Parkour Events hub.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Permaculture HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ PK challenge project hub.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Q1.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Q2.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Q3.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Q4.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Quotes.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Reading.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Rob Communication Preferences.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Rob Voice Model — Continuous Learning Project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ September.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Task Inbox.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Task Management HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Task Routing Workflow.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Taxes HUB.md: EDITED → archives
+1. 🎯 Second Brain🧠\✱ Voice-to-Obsidian App Project.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ website hub note.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Work.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ World Chase Tag HUB.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\✱ Years.md: SKIP (already has nav bar)
+1. 🎯 Second Brain🧠\🏠 Home.md: EDITED → archives
+1. 🎯 Second Brain🧠\🚀 Shared Ownership with Friends.md: EDITED → archives
+1. 🎯 Second Brain🧠\🛠️ Tools that might work if.md: EDITED → archives
+1. 🎯 Second Brain🧠\🧠 Second Brain.md: EDITED → archives
+1. 🎯 Second Brain🧠\🧰 My Toolbox.md: EDITED → archives
+
+[APPLIED] Edited: 229 | Skipped (already done): 755 | Errors: 0 | Unmatched: skipped by classifier

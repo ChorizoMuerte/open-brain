@@ -1,0 +1,10 @@
+# Obsidian plugins contain bundled third-party secrets (OAuth keys etc.)
+.obsidian/plugins/
+
+# Obsidian workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# OS
+.DS_Store
+Thumbs.db
